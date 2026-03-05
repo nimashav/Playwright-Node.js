@@ -1,0 +1,23 @@
+{
+  "name": "playwright-node",
+  "version": "1.0.0",
+  "description": "Playwright automation with Node js",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nimashav/Playwright-Node.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nimashav/Playwright-Node.js/issues"
+  },
+  "homepage": "https://github.com/nimashav/Playwright-Node.js#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0"
+  }
+}
